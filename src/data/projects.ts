@@ -24,28 +24,22 @@ export const projects: Project[] = [
   {
     slug: "stackon",
     name: "Stackon",
-    tagline: "An agentic development environment powered by Claude and Codex.",
+    tagline: "Handover and aftercare for client apps built with Lovable or Bolt.",
     description:
-      "Stackon is the agentic development environment for engineering teams who refuse to fly blind. It brings multi-agent orchestration together with first-class observability, evals, bring-your-own compute, and a creator marketplace — so every agent run is traceable, measurable, and reproducible.",
+      "Stackon is handover and aftercare software for client apps built with Lovable or Bolt. It records who owns every account behind the app, then runs nightly backups, uptime checks and monthly reports.",
     url: "https://stackon.ai",
-    previewImage: "https://stackon.ai/opengraph-image",
-    tags: [
-      "Multi-agent orchestration",
-      "Observability",
-      "Evals",
-      "BYO compute",
-      "Claude",
-      "Codex",
-    ],
-    year: "2025",
+    previewImage: "https://stackon.ai/opengraph-image.png",
+    tags: ["App handover", "Backups", "Uptime", "Lovable", "Bolt", "Supabase"],
+    year: "2026",
     status: "Live",
     featured: true,
     highlights: [
-      "Multi-agent orchestration with first-class observability",
-      "Built-in evals to measure and compare agent runs",
-      "Bring-your-own compute and a creator marketplace",
+      "A dated record of who owns every account behind the app",
+      "Nightly backups, restored every week to prove they work",
+      "Uptime alerts and a monthly report for the client",
     ],
-    allowEmbed: true,
+    // stackon.ai refuses to load inside other sites' frames.
+    allowEmbed: false,
   },
 ];
 
